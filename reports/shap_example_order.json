@@ -1,0 +1,53 @@
+{
+  "order_id": "ed4116f3f55e67e9a26b9f1891ba2497",
+  "model_version": "opsmind-v1.0",
+  "late_probability": 0.6196,
+  "risk_category": "High",
+  "baseline_probability": 0.0698,
+  "explanation_method": "shap.TreeExplainer",
+  "contribution_units": "log-odds",
+  "top_factors": [
+    {
+      "feature": "days_remaining_at_approval",
+      "label": "Days left in promise at approval",
+      "value": "8.34",
+      "contribution": 1.3966,
+      "direction": "increases risk"
+    },
+    {
+      "feature": "distance_km",
+      "label": "Seller-customer distance (km, straight line)",
+      "value": "2,192 km",
+      "contribution": 0.55194,
+      "direction": "increases risk"
+    },
+    {
+      "feature": "customer_region",
+      "label": "Customer region",
+      "value": "Northeast",
+      "contribution": 0.49073,
+      "direction": "increases risk"
+    },
+    {
+      "feature": "purchase_month",
+      "label": "Purchase month",
+      "value": "8",
+      "contribution": -0.37781,
+      "direction": "decreases risk"
+    },
+    {
+      "feature": "approval_delay_hours",
+      "label": "Payment approval delay (hours)",
+      "value": "266.6",
+      "contribution": 0.30006,
+      "direction": "increases risk"
+    },
+    {
+      "feature": "seller_shipping_window_days",
+      "label": "Seller dispatch deadline (days)",
+      "value": "-3.0",
+      "contribution": -0.28023,
+      "direction": "decreases risk"
+    }
+  ]
+}

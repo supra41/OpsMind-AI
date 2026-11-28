@@ -1,0 +1,33 @@
+feature,label,mean_abs_shap,share_pct
+days_remaining_at_approval,Days left in promise at approval,0.6314043338064022,17.450846581780592
+purchase_month,Purchase month,0.5845328694857187,16.15540610231368
+seller_hist_handling_days,Seller's historical dispatch time (days),0.2899851527858729,8.014652642235571
+customer_state,Customer state,0.2191719166609837,6.0575059243390434
+distance_km,"Seller-customer distance (km, straight line)",0.20732792036416697,5.730159798846183
+promised_delivery_days,Promised delivery window (days),0.20606132009366004,5.6951533127997385
+seller_hist_late_rate,Seller's historical late rate,0.15625414368430152,4.318575187414398
+seller_hist_n_outcomes,Seller's observed past deliveries,0.11933272830962234,3.298135635785859
+seller_shipping_window_days,Seller dispatch deadline (days),0.11400638710087613,3.150925427842393
+total_freight,Freight charged (R$),0.10678240447514847,2.951267925096023
+seller_orders_last_7d,Seller's orders in last 7 days,0.09875198354620006,2.7293219609728703
+approval_delay_hours,Payment approval delay (hours),0.09322253415531208,2.576498218981114
+customer_region,Customer region,0.0916337751480217,2.5325878620082602
+same_state,Seller and customer in same state,0.08583731716537149,2.3723844969740546
+avg_item_price,Average item price (R$),0.08542878268691882,2.3610933604944133
+seller_prior_orders,Seller's prior orders,0.08307713001300533,2.29609803526644
+seller_state,Seller state,0.07042568040222202,1.9464353953793327
+seller_count,Number of sellers,0.06995302771199494,1.9333721502573125
+total_volume_cm3,Total volume (cm³),0.050202085865327296,1.3874926914736985
+product_category,Product category,0.041349464164208864,1.1428226205201995
+item_count,Number of items,0.03386807500591337,0.9360508778668748
+max_product_weight_g,Heaviest item (g),0.0268620500536182,0.7424173216104859
+total_price,Order value (R$),0.025734812367276757,0.7112625593253457
+purchase_dow,Purchase weekday,0.025238877293440362,0.6975558322335791
+total_weight_g,Total weight (g),0.0233498445174943,0.645346464327819
+purchase_hour,Purchase hour,0.02256819969267332,0.6237432487826181
+freight_ratio,Freight-to-price ratio,0.018463344519938012,0.5102926529845283
+distinct_products,Distinct products,0.013290646099915225,0.3673288472129417
+max_installments,Installments,0.012527242021773903,0.3462297721286161
+payment_type,Payment type,0.009979252670349282,0.2758080647011926
+category_count,Number of categories,0.001145152300223708,0.03164988903941294
+payment_count,Payment records,0.0004189549495776494,0.011579139005401378
